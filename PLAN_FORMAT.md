@@ -89,6 +89,13 @@ starch, side, main.
 - **Main and side are independent.** They are just two dishes made on the same day. A main task never
   refers to the side (no "serve with the raita", no side steps in its running order, no "reuses
   leftover side"), and a side never refers to the main. The starch may be mentioned in the main.
+- **Chicken thighs come from the freezer** (user, 3 Dec 2026). Every chicken dish gets a defrost task
+  on the day before: `Fri pre-main — Defrost the chicken thighs` (plate, bottom shelf of the fridge,
+  overnight), and the main carries a `Note:` that it needs them defrosted since the day before.
+- **Ghee and butter are swapped for vegetable oil** (olive oil for brushing breads) to keep saturated
+  fat down; the dish says so in a `Note:` (from 3 Dec 2026).
+- A starch with its own long lead time (dosa batter) gets a `make-ahead starch` task, e.g.
+  `Tues make-ahead starch — Dosa batter` on the day before.
 - Soaking every dal or legume gets its own task. It is a mandatory wait, so it is a pre-main (or
   pre-side), not a prep. When it sits on the day before, prefix the dish's day: `Thurs pre-main — Soak chickpeas`.
 - **Classifying work done before a dish** (user, 19 Oct 2026). Two questions: does it keep (could it be
